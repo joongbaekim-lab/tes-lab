@@ -536,6 +536,8 @@ window.TES_EN = {
 "공학자의 진로설계 오픈카톡방": "Career Design for Engineers KakaoTalk Open Chat",
 "1주차 강의자료": "Week 1 Lecture Materials",
 "2주차 강의자료": "Week 2 Lecture Materials",
+"3주차 강의자료": "Week 3 Lecture Materials",
+"4주차 강의자료": "Week 4 Lecture Materials",
 "나는 누구인가 발표자료 템플릿": "\"Who Am I\" Presentation Template",
 "나는 누구인가 투표": "\"Who Am I\" Vote",
 "2026년 11월 21일 공지 · '나는 누구인가' 발표자 안내": "Notice, Nov. 21, 2026 · \"Who Am I\" Presenters",
