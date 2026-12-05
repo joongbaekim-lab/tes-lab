@@ -619,5 +619,10 @@ window.TES_EN = {
 "장소: 4공학관 2층 대강당": "Venue: Engineering Building 4, 2nd floor, Main Auditorium",
 "기말고사: 1시간": "Final exam: 1 hour",
 "조별 발표: 약 4시간 (예상)": "Group presentations: approx. 4 hours (estimated)",
-"조별 발표 시간: 13분 이상 15분 이하 (질의응답 제외)": "Presentation length per group: 13–15 minutes (excluding Q&A)"
+"조별 발표 시간: 13분 이상 15분 이하 (질의응답 제외)": "Presentation length per group: 13–15 minutes (excluding Q&A)",
+"2026년 12월 5일 공지 · 조별 발표 일정 안내": "Notice, Dec. 5, 2026 · Group Presentation Schedule",
+"일시: 2026년 12월 14일(월요일) 오후 3시": "Date & time: Mon., Dec. 14, 2026, 3:00 PM",
+"장소: 강의실": "Venue: Classroom",
+"조별 발표 시간: 10분 이상 12분 이하": "Presentation length per group: 10–12 minutes",
+"발표자료 송부: 수업자료 참고": "Sending presentation files: see the course materials"
 };
