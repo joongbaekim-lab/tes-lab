@@ -613,5 +613,11 @@ window.TES_EN = {
 "발표 주제: 레이놀즈 수 측정 실험": "Presentation Topic: Reynolds Number Measurement Experiment",
 "발표 주제: 비접촉 온도 측정 실험": "Presentation Topic: Non-contact Temperature Measurement Experiment",
 "발표 주제: 온도 측정 실험": "Presentation Topic: Temperature Measurement Experiment",
-"발표 주제: 자연·강제대류 열전달 실험": "Presentation Topic: Natural and Forced Convection Heat Transfer Experiment"
+"발표 주제: 자연·강제대류 열전달 실험": "Presentation Topic: Natural and Forced Convection Heat Transfer Experiment",
+"2026년 12월 5일 공지 · 기말고사 및 조별 발표 안내": "Notice, Dec. 5, 2026 · Final Exam and Group Presentations",
+"일시: 2026년 12월 14일(월요일) 오전 9시 ~ 오후 2시": "Date & time: Mon., Dec. 14, 2026, 9:00 AM – 2:00 PM",
+"장소: 4공학관 2층 대강당": "Venue: Engineering Building 4, 2nd floor, Main Auditorium",
+"기말고사: 1시간": "Final exam: 1 hour",
+"조별 발표: 약 4시간 (예상)": "Group presentations: approx. 4 hours (estimated)",
+"조별 발표 시간: 13분 이상 15분 이하 (질의응답 제외)": "Presentation length per group: 13–15 minutes (excluding Q&A)"
 };
