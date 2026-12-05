@@ -605,5 +605,6 @@ window.TES_EN = {
 "강의노트 Chapter 12": "Lecture Notes Chapter 12",
 "10월 13일 퀴즈 성적표": "Oct. 13 Quiz Scores",
 "중간고사 채점표": "Midterm Exam Scores",
-"숙제 제출 현황": "Homework Submission Status"
+"숙제 제출 현황": "Homework Submission Status",
+"기말고사 예비 문제 (80문항)": "Final Exam Practice Questions (80 items)"
 };
