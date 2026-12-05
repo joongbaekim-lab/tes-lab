@@ -612,5 +612,6 @@ window.TES_EN = {
 "발표 주제: 팰티어 성능 실험": "Presentation Topic: Peltier Performance Experiment",
 "발표 주제: 레이놀즈 수 측정 실험": "Presentation Topic: Reynolds Number Measurement Experiment",
 "발표 주제: 비접촉 온도 측정 실험": "Presentation Topic: Non-contact Temperature Measurement Experiment",
-"발표 주제: 온도 측정 실험": "Presentation Topic: Temperature Measurement Experiment"
+"발표 주제: 온도 측정 실험": "Presentation Topic: Temperature Measurement Experiment",
+"발표 주제: 자연·강제대류 열전달 실험": "Presentation Topic: Natural and Forced Convection Heat Transfer Experiment"
 };
