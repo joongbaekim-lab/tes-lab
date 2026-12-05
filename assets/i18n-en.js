@@ -624,5 +624,5 @@ window.TES_EN = {
 "일시: 2026년 12월 14일(월요일) 오후 3시": "Date & time: Mon., Dec. 14, 2026, 3:00 PM",
 "장소: 강의실": "Venue: Classroom",
 "조별 발표 시간: 10분 이상 12분 이하": "Presentation length per group: 10–12 minutes",
-"발표자료 송부: 수업자료 참고": "Sending presentation files: see the course materials"
+"발표자료 송부:": "Send presentation files to:"
 };
