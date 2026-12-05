@@ -606,5 +606,11 @@ window.TES_EN = {
 "10월 13일 퀴즈 성적표": "Oct. 13 Quiz Scores",
 "중간고사 채점표": "Midterm Exam Scores",
 "숙제 제출 현황": "Homework Submission Status",
-"기말고사 예비 문제 (80문항)": "Final Exam Practice Questions (80 items)"
+"기말고사 예비 문제 (80문항)": "Final Exam Practice Questions (80 items)",
+"발표 주제: 복사열전달 실험": "Presentation Topic: Radiative Heat Transfer Experiment",
+"발표 주제: 열전도도 측정 실험": "Presentation Topic: Thermal Conductivity Measurement Experiment",
+"발표 주제: 팰티어 성능 실험": "Presentation Topic: Peltier Performance Experiment",
+"발표 주제: 레이놀즈 수 측정 실험": "Presentation Topic: Reynolds Number Measurement Experiment",
+"발표 주제: 비접촉 온도 측정 실험": "Presentation Topic: Non-contact Temperature Measurement Experiment",
+"발표 주제: 온도 측정 실험": "Presentation Topic: Temperature Measurement Experiment"
 };
