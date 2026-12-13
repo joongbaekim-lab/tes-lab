@@ -624,5 +624,9 @@ window.TES_EN = {
 "일시: 2026년 12월 14일(월요일) 오후 3시": "Date & time: Mon., Dec. 14, 2026, 3:00 PM",
 "장소: 강의실": "Venue: Classroom",
 "조별 발표 시간: 10분 이상 12분 이하": "Presentation length per group: 10–12 minutes",
-"발표자료 송부:": "Send presentation files to:"
+"발표자료 송부:": "Send presentation files to:",
+"나의 미래설계하기 제출 현황 (3주차 과제)": "Designing My Future Submission Status (Week 3 Assignment)",
+"나의 미래설계하기 제출 현황 (3주차 과제) ↗": "Designing My Future Submission Status (Week 3 Assignment) ↗",
+"직종별 채용정보조사 제출 현황 (5주차 조별 과제)": "Job Market Research by Occupation Submission Status (Week 5 Group Assignment)",
+"직종별 채용정보조사 제출 현황 (5주차 조별 과제) ↗": "Job Market Research by Occupation Submission Status (Week 5 Group Assignment) ↗"
 };
