@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TES Lab. 2026 Fall · Career Design for Engineers · Week 5 Peer Recommendation">
+  <meta name="robots" content="noindex">
+  <title>Career Design · Week 5 Peer Recommendation | TES Lab.</title><link rel="stylesheet" href="styles.css"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/favicon-180.png"><script src="assets/i18n-en.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="assets/knu-seal-128.png" alt="Kongju National University" width="46" height="46"><span class="brand-name">TES Lab.<small>Thermal Energy Solutions Lab.</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button><nav id="site-nav" class="site-nav" aria-label="Main menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="team.html">People</a><div class="nav-item has-sub"><a href="achievements.html">Achievements</a><div class="nav-sub"><a href="publications.html">Publications</a><a href="conferences.html">Conferences</a><a href="patents.html">Patents</a></div></div><a href="open-courses.html">Open Courses</a><a href="news.html">News</a><a aria-current="page" href="lectures.html">Lectures</a><a href="contact.html">Contact</a></nav></header>
+  <main id="main" data-api-url="https://script.google.com/macros/s/AKfycbwTh-fc0-w8QS3TNNB1qw5ypeO8OLevJrKqAeQBmkDASRg-7gC8NwEnC0JJTw4MBxVw/exec">
+    <section class="page-hero course-hero"><p class="eyebrow">LECTURES / 2026 FALL</p><a class="course-back" href="course-career-design-week5.html">← 조별 발표자료 보기</a><p class="course-tag">2026 FALL · COURSE 04 · WEEK 5</p><h1>조별 발표자료 동료 추천</h1><p class="course-en">Peer Recommendation · Job Market Research by Occupation</p></section>
+    <section class="section-wrap course-page">
+      <div class="course-summary"><p class="course-intro">조사 내용이 구체적이고 진로 탐색에 도움이 되어 동료에게 추천하고 싶은 조 <strong id="choiceCountLead">2</strong>개를 골라 주세요. 자신이 속한 조는 선택할 수 없고, 제출은 1인 1회입니다.</p></div>
+
+      <section class="res-section vote-login" data-kind="notice" id="loginPanel">
+        <header class="res-head"><span class="res-icon" aria-hidden="true">🪪</span><h2>수강생 확인</h2></header>
+        <form class="vote-form" id="loginForm" novalidate>
+          <p class="vote-hint">출석부에 등록된 학번과 이름을 입력해 주세요.</p>
+          <div class="vote-field"><label for="studentId">학번</label><input id="studentId" type="text" inputmode="numeric" pattern="[0-9]{9}" maxlength="9" autocomplete="off" placeholder="숫자 9자리" required></div>
+          <div class="vote-field"><label for="studentName">이름</label><input id="studentName" type="text" autocomplete="off" maxlength="50" required></div>
+          <button id="signInButton" class="vote-primary" type="submit">추천 시작</button>
+          <p class="vote-message" id="loginMessage" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="res-section" data-kind="material" id="room" hidden>
+        <header class="res-head"><span class="res-icon" aria-hidden="true">👍</span><h2 id="roomHeading" tabindex="-1">조별 발표자료</h2><button type="button" id="leave" class="vote-subtle">나가기</button></header>
+        <div class="vote-body">
+          <p class="vote-hint" id="roomHint">'전체 보기'로 자료를 읽고, 추천할 조의 '선택'을 눌러 주세요.</p>
+          <p id="completion" class="vote-complete" role="status"></p>
+          <div class="vote-grid" id="items"></div>
+          <div class="vote-bar" id="ballot"><p role="status" aria-live="polite"><strong>선택 <span id="count">0</span> / <span id="choiceCount">2</span></strong> <span id="selectedSummary" class="vote-hint"></span></p><button type="button" id="review" class="vote-primary" disabled>선택 확인</button></div>
+          <p id="roomMessage" class="vote-message" role="alert"></p>
+        </div>
+      </section>
+
+      <p class="people-footnote">추천 결과는 담당 교수만 확인하며, 학번·이름은 출석부 대조에만 사용합니다.</p>
+    </section>
+  </main>
+  <dialog class="vote-dialog" id="confirmDialog" aria-labelledby="confirmTitle"><h2 id="confirmTitle">이 조들을 추천할까요?</h2><p class="vote-list" id="confirmChoices"></p><p class="vote-hint">제출하면 선택이 확정되며 다시 바꿀 수 없습니다.</p>
+    <div class="vote-actions"><button type="button" id="cancelSubmit" class="vote-subtle">다시 고르기</button><button class="vote-primary" type="button" id="submitVote">추천 제출</button></div>
+    <p class="vote-message" id="submitMessage" role="alert"></p></dialog>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><img class="brand-mark" src="assets/knu-seal-128.png" alt="Kongju National University" width="46" height="46"><span class="brand-name">TES Lab.<small>Thermal Energy Solutions Lab.</small></span></a><p>Department of Mechanical and Automotive Engineering<br>Kongju National University</p><p><a href="mailto:joongbae.kim@kongju.ac.kr">joongbae.kim@kongju.ac.kr</a><br>+82-41-521-9249</p><span class="copyright">© TES Lab. · KNU</span></footer>
+  <script>
+  (() => {
+    'use strict';
+    const API_URL = (document.getElementById('main').dataset.apiUrl || '').trim();
+    const GALLERY = 'course-career-design-week5.html';
+    const PRESET = Number(new URLSearchParams(location.search).get('team')) || 0;
+    const byId = (id) => document.getElementById(id);
+    const ui = Object.fromEntries(['loginPanel','loginForm','loginMessage','studentId','studentName','signInButton','room','roomHeading','roomHint','leave','completion','items','ballot','count','choiceCount','choiceCountLead','selectedSummary','review','roomMessage','confirmDialog','confirmChoices','cancelSubmit','submitVote','submitMessage'].map(id => [id, byId(id)]));
+    const chosen = new Set(); const tiles = new Map();
+    let token = '', voted = false, signingIn = false, sending = false, ownTeam = 0, limit = 2, sessionEpoch = 0, expiryTimer = 0;
+    const label = n => n + '조';
+    const sortedChoices = () => [...chosen].sort((a, b) => a - b);
+    async function api(payload) {
+      const res = await fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), redirect: 'follow' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }
+    function closeDialog(d) { if (d.open) d.close(); }
+    function leaveRoom(reason) {
+      sessionEpoch++; clearTimeout(expiryTimer); closeDialog(ui.confirmDialog);
+      token = ''; voted = false; sending = false; chosen.clear(); tiles.clear(); ui.items.textContent = '';
+      ui.room.hidden = true; ui.loginPanel.hidden = false; ui.loginMessage.textContent = reason || '';
+      ui.roomMessage.textContent = ''; ui.completion.textContent = ''; ui.loginForm.reset(); ui.studentId.focus();
+    }
+    function showError(result, target, fallback) {
+      if (result && result.code === 'SESSION_EXPIRED') { leaveRoom('접속 시간이 끝났습니다. 학번과 이름을 다시 입력해 주세요.'); return; }
+      target.textContent = result && typeof result.message === 'string' ? result.message : fallback;
+    }
+    function setVoted() {
+      voted = true; chosen.clear(); closeDialog(ui.confirmDialog);
+      ui.completion.textContent = '추천을 제출했습니다. 감사합니다.';
+      ui.roomHint.textContent = '자료는 조별 발표자료 페이지에서 계속 볼 수 있습니다.';
+      refresh(); ui.roomHeading.focus();
+    }
+    function toggle(n) {
+      if (voted || sending || n === ownTeam) return;
+      if (chosen.has(n)) chosen.delete(n); else if (chosen.size < limit) chosen.add(n);
+      refresh();
+    }
+    function refresh() {
+      const atLimit = chosen.size === limit;
+      for (const [n, tile] of tiles) {
+        const selected = chosen.has(n);
+        tile.checkbox.checked = selected;
+        tile.checkbox.disabled = voted || sending || n === ownTeam || (atLimit && !selected);
+        tile.pick.hidden = voted; tile.card.classList.toggle('chosen', selected && !voted);
+      }
+      ui.ballot.hidden = voted; ui.count.textContent = String(chosen.size);
+      ui.selectedSummary.textContent = chosen.size ? '· ' + sortedChoices().map(label).join(', ') : '';
+      ui.review.disabled = !atLimit || voted || sending;
+    }
+    function makeTiles(teams) {
+      const fragment = document.createDocumentFragment();
+      teams.forEach(t => {
+        const n = Number(t.number) || 0; if (!n) return;
+        const card = document.createElement('div'); card.className = 'vote-tile' + (n === ownTeam ? ' own' : '');
+        const img = document.createElement('img'); img.loading = 'lazy'; img.alt = label(n) + ' 발표자료 첫 페이지';
+        img.src = String(t.image || '').replace(/\.jpg$/i, '-thumb.jpg');
+        const body = document.createElement('div'); body.className = 'vote-tile-body';
+        const strong = document.createElement('strong'); strong.textContent = label(n) + (n === ownTeam ? ' (내 조)' : '');
+        const title = document.createElement('span'); title.className = 'vote-tile-title'; title.textContent = t.title || '';
+        const link = document.createElement('a'); link.className = 'vote-link'; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        link.href = GALLERY + '#team-' + String(n).padStart(2, '0'); link.textContent = '전체 보기 ↗';
+        const pick = document.createElement('label'); pick.className = 'vote-pick';
+        const checkbox = document.createElement('input'); checkbox.type = 'checkbox'; checkbox.setAttribute('aria-label', label(n) + ' 추천 선택');
+        checkbox.addEventListener('change', () => toggle(n));
+        const text = document.createElement('span'); text.textContent = n === ownTeam ? '선택 불가' : '선택';
+        pick.append(checkbox, text); body.append(strong, title, link, pick); card.append(img, body);
+        fragment.append(card); tiles.set(n, { card, checkbox, pick });
+      });
+      ui.items.append(fragment);
+    }
+    ui.loginForm.addEventListener('submit', async event => {
+      event.preventDefault(); if (signingIn) return;
+      const id = ui.studentId.value.trim(), name = ui.studentName.value.trim();
+      if (!/^\d{9}$/.test(id) || !name) { ui.loginMessage.textContent = '학번 9자리와 이름을 확인해 주세요.'; return; }
+      if (!API_URL) { ui.loginMessage.textContent = '추천 접수가 아직 열리지 않았습니다.'; return; }
+      signingIn = true; ui.signInButton.disabled = true; ui.signInButton.textContent = '확인 중…'; ui.loginMessage.textContent = '';
+      try {
+        const result = await api({ action: 'signIn', id, name });
+        if (!result || !result.ok || typeof result.token !== 'string' || !result.token) { showError(result, ui.loginMessage, '학번과 이름을 확인해 주세요.'); return; }
+        token = result.token; sessionEpoch++; voted = Boolean(result.hasVoted); ownTeam = Number(result.ownTeam) || 0;
+        limit = Number(result.choices) || 2; ui.choiceCount.textContent = String(limit); ui.choiceCountLead.textContent = String(limit);
+        chosen.clear(); tiles.clear(); ui.items.textContent = '';
+        makeTiles(Array.isArray(result.teams) ? result.teams : []);
+        if (PRESET && tiles.has(PRESET) && PRESET !== ownTeam && !voted) chosen.add(PRESET);
+        ui.loginForm.reset(); ui.loginPanel.hidden = true; ui.room.hidden = false; ui.roomMessage.textContent = '';
+        ui.completion.textContent = voted ? '추천을 이미 제출했습니다.' : '';
+        const remaining = Number(result.expiresAt) - Date.now();
+        if (Number.isFinite(remaining) && remaining > 0 && remaining < 2147483647) expiryTimer = setTimeout(() => leaveRoom('접속 시간이 끝났습니다. 학번과 이름을 다시 입력해 주세요.'), remaining);
+        refresh(); ui.roomHeading.focus(); ui.room.scrollIntoView({ block: 'start' });
+      } catch (err) { ui.loginMessage.textContent = '서버와 연결하지 못했습니다. 잠시 후 다시 시도해 주세요. [' + (err && err.message ? err.message : String(err)) + ']'; }
+      finally { signingIn = false; ui.signInButton.disabled = false; ui.signInButton.textContent = '추천 시작'; }
+    });
+    ui.leave.addEventListener('click', () => leaveRoom(''));
+    ui.review.addEventListener('click', () => {
+      if (voted || chosen.size !== limit || sending) return;
+      ui.confirmChoices.textContent = sortedChoices().map(label).join(' · ');
+      ui.submitMessage.textContent = ''; ui.confirmDialog.showModal(); ui.cancelSubmit.focus();
+    });
+    ui.cancelSubmit.addEventListener('click', () => { if (!sending) closeDialog(ui.confirmDialog); });
+    ui.confirmDialog.addEventListener('cancel', e => { if (sending) e.preventDefault(); });
+    ui.submitVote.addEventListener('click', async () => {
+      if (!token || voted || sending || chosen.size !== limit) return;
+      const epoch = sessionEpoch; sending = true; ui.cancelSubmit.disabled = true; ui.submitVote.disabled = true;
+      ui.submitVote.textContent = '제출 중…'; ui.submitMessage.textContent = ''; refresh();
+      try {
+        const result = await api({ action: 'castVote', token, choices: sortedChoices() });
+        if (epoch !== sessionEpoch) return;
+        if (result && (result.ok || result.code === 'ALREADY_VOTED')) { setVoted(); return; }
+        showError(result, ui.submitMessage, '추천이 완료되지 않았습니다. 잠시 후 다시 시도해 주세요.');
+      } catch (err) { if (epoch === sessionEpoch) ui.submitMessage.textContent = '접수 결과를 확인하지 못했습니다. 다시 제출하면 접수 여부를 확인합니다. [' + (err && err.message ? err.message : String(err)) + ']'; }
+      finally { sending = false; ui.cancelSubmit.disabled = false; ui.submitVote.disabled = false; ui.submitVote.textContent = '추천 제출'; refresh(); }
+    });
+  })();
+  </script>
+</body>
+</html>

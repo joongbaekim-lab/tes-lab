@@ -672,5 +672,20 @@ window.TES_EN = {
 "6조": "Group 6",
 "7조": "Group 7",
 "8조": "Group 8",
-"9조": "Group 9"
+"9조": "Group 9",
+"← 조별 발표자료 보기": "← Group presentations",
+"조별 발표자료 동료 추천": "Peer Recommendation for Group Presentations",
+"수강생 확인": "Student check",
+"출석부에 등록된 학번과 이름을 입력해 주세요.": "Enter your student ID and name as registered.",
+"학번": "Student ID",
+"이름": "Name",
+"추천 시작": "Start",
+"나가기": "Leave",
+"'전체 보기'로 자료를 읽고, 추천할 조의 '선택'을 눌러 주세요.": "Open 'View all' to read, then tick 'Select' for the groups you recommend.",
+"선택 확인": "Review selection",
+"이 조들을 추천할까요?": "Recommend these groups?",
+"제출하면 선택이 확정되며 다시 바꿀 수 없습니다.": "Once submitted, the selection is final.",
+"다시 고르기": "Choose again",
+"추천 제출": "Submit",
+"추천 결과는 담당 교수만 확인하며, 학번·이름은 출석부 대조에만 사용합니다.": "Only the instructor sees the results; ID and name are used only to check the roster."
 };
