@@ -1166,3 +1166,21 @@ html.lang-en .research-jump a { white-space: normal; align-items: flex-start; }
   .site-nav.is-open { max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding-bottom: 28px; box-shadow: 0 18px 30px rgba(21, 32, 27, .10); }
   .menu-toggle { white-space: nowrap; flex-shrink: 0; }
 }
+
+/* Career Design week 5: group presentation gallery */
+.team-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.team-nav a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 15px; font-weight: 800; }
+.team-nav a:hover { color: #fff; background: var(--accent); border-color: var(--accent); }
+.gallery-team .res-head { flex-wrap: wrap; }
+.gallery-team .res-head .res-meta { margin-left: auto; }
+.gallery-frame { position: relative; max-height: 720px; overflow: hidden; background: #e9edea; }
+.gallery-frame img { display: block; width: 100%; height: auto; }
+.gallery-frame:not(.open)::after { position: absolute; right: 0; bottom: 0; left: 0; height: 120px; background: linear-gradient(180deg, rgba(255, 255, 255, 0), #fff); content: ""; pointer-events: none; }
+.gallery-frame.open { max-height: none; }
+.gallery-tools { padding: 14px 22px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.gallery-toggle, .gallery-open { padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.gallery-toggle:hover, .gallery-open:hover { border-color: var(--c); background: var(--soft-c); }
+.rec-button { margin-left: auto; padding: 9px 18px; color: #fff !important; background: var(--c); border-radius: 999px; font-size: 15px; font-weight: 800; }
+.rec-button:hover { background: var(--ink); }
+.rec-button[aria-disabled="true"] { background: #9aa6a0; cursor: default; }
+@media (max-width: 860px) { .gallery-frame { max-height: 520px; } .rec-button { margin-left: 0; width: 100%; justify-content: center; text-align: center; } }
