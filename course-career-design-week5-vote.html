@@ -96,7 +96,7 @@
     }
     function makeTiles(teams) {
       const fragment = document.createDocumentFragment();
-      teams.forEach(t => {
+      [...teams].sort((a, b) => Number(a.number) - Number(b.number)).forEach(t => {
         const n = Number(t.number) || 0; if (!n) return;
         const card = document.createElement('div'); card.className = 'vote-tile' + (n === ownTeam ? ' own' : '');
         const img = document.createElement('img'); img.loading = 'lazy'; img.alt = label(n) + ' 발표자료 첫 페이지';
