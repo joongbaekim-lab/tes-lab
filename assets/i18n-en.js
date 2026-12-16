@@ -609,6 +609,7 @@ window.TES_EN = {
 "10월 13일 퀴즈 성적표": "Oct. 13 Quiz Scores",
 "중간고사 채점표": "Midterm Exam Scores",
 "기말고사 채점표": "Final Exam Scores",
+"기말고사 채점 결과 (문항별 점수)": "Final Exam Results (Scores by Question)",
 "숙제 제출 현황": "Homework Submission Status",
 "기말고사 예비 문제 (80문항)": "Final Exam Practice Questions (80 items)",
 "발표 주제: 복사열전달 실험": "Presentation Topic: Radiative Heat Transfer Experiment",
