@@ -1,5 +1,7 @@
 /* TES Lab. Korean -> English dictionary for the KOR/ENG switch. Keys must match the Korean text exactly. */
 window.TES_EN = {
+"한국정밀공학회 2026년도 추계학술대회(창원 CECO) 구두 발표 (이상욱) 및 포스터 발표 (이채원) - 'CFD 기반 딥러닝 모델을 적용한 21700 원통형 배터리 사이드 냉각 플레이트 최적화', '4680 원통형 배터리 냉각 유로의 딤플 배열 최적화에 따른 표면 열전달 계수 향상 연구'": "Oral presentation (Sanguk Lee) and poster presentation (Chaewon Lee) at the KSPE 2026 Fall Conference (Changwon CECO) - 'CFD-based deep learning model for optimizing a side cooling plate of 21700 cylindrical batteries', 'Enhancement of surface heat transfer coefficient through dimple arrangement optimization in 4680 cylindrical battery cooling channels'",
+"한국정밀공학회 추계학술대회 구두 발표 (이상욱) 및 포스터 발표 (이채원)": "Oral (Sanguk Lee) and poster (Chaewon Lee) presentations at the KSPE 2026 Fall Conference",
 "AFORE 2026(Asia-Pacific Forum on Renewable Energy, 제주) 포스터 발표 및 'Excellent Poster Presentation Award' 수상 (오환희, 김대희)": "Poster presentations at AFORE 2026 (Asia-Pacific Forum on Renewable Energy, Jeju) and Excellent Poster Presentation Awards (Hwanhee Oh, Daehee Kim)",
 "계단식 주파수 가열 위상 잠금 열화상을 이용한 에폭시 몰딩 컴파운드 내부 결함의 신속 검출에 관한 수치해석 연구": "Numerical Study on Rapid Detection of Internal Defects in Epoxy Molding Compound Using Stepped-Frequency Heating Lock-in Thermography",
 "오늘 하루 보지 않기": "Don't show again today",
