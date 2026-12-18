@@ -1,5 +1,9 @@
 /* TES Lab. Korean -> English dictionary for the KOR/ENG switch. Keys must match the Korean text exactly. */
 window.TES_EN = {
+"TES Lab. 졸업생 허연수 결혼 💐 - 두 사람의 새로운 출발을 진심으로 축하합니다! 💍🎉": "TES Lab. alumnus Yeonsu Heo got married 💐 - Heartfelt congratulations on your new beginning! 💍🎉",
+"University of Florida (Flux Lab.) 방문 - 국제 공동연구 논의 및 연구 교류, 방문 연구 중인 함용식 연구원과의 만남 (김중배)": "Visit to the University of Florida (Flux Lab.) - International collaboration discussions, research exchange, and meeting visiting researcher Yongsik Ham (Joong Bae Kim)",
+"졸업생 허연수 결혼 축하 💐": "Congratulations to alumnus Yeonsu Heo on the wedding 💐",
+"University of Florida (Flux Lab.) 방문 및 연구 교류": "Visit to the University of Florida (Flux Lab.) and research exchange",
 "한국정밀공학회 2026년도 추계학술대회(창원 CECO) 구두 발표 (이상욱) 및 포스터 발표 (이채원) - 'CFD 기반 딥러닝 모델을 적용한 21700 원통형 배터리 사이드 냉각 플레이트 최적화', '4680 원통형 배터리 냉각 유로의 딤플 배열 최적화에 따른 표면 열전달 계수 향상 연구'": "Oral presentation (Sanguk Lee) and poster presentation (Chaewon Lee) at the KSPE 2026 Fall Conference (Changwon CECO) - 'CFD-based deep learning model for optimizing a side cooling plate of 21700 cylindrical batteries', 'Enhancement of surface heat transfer coefficient through dimple arrangement optimization in 4680 cylindrical battery cooling channels'",
 "한국정밀공학회 추계학술대회 구두 발표 (이상욱) 및 포스터 발표 (이채원)": "Oral (Sanguk Lee) and poster (Chaewon Lee) presentations at the KSPE 2026 Fall Conference",
 "AFORE 2026(Asia-Pacific Forum on Renewable Energy, 제주) 포스터 발표 및 'Excellent Poster Presentation Award' 수상 (오환희, 김대희)": "Poster presentations at AFORE 2026 (Asia-Pacific Forum on Renewable Energy, Jeju) and Excellent Poster Presentation Awards (Hwanhee Oh, Daehee Kim)",
