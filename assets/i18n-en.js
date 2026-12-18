@@ -376,6 +376,7 @@ window.TES_EN = {
 "회전 및 잠금 기능을 위한 와이어 메커니즘 기반 가변형 버스 손잡이": "Variable bus handle based on a wire mechanism for rotation and locking functions",
 "주세영, 윤호영, 강희문, 이재서, 김중배* ·": "Seyoung Joo, Hoyoung Yoon, Heemun Kang, Jaeseo Lee, Joong Bae Kim* ·",
 "대한기계학회지": "Transactions of the Korean Society of Mechanical Engineers",
+"* 교신저자 · † 공동 1저자": "* Corresponding author · † Co-first authors",
 "기술과 교육 (대한기계학회논문집 C권)": "Transactions of the KSME C: Industrial Technology and Innovation",
 "차량 사고 발생음을 이용한 FFT 분석 기반 고속도로 2차 사고 예방 시스템": "FFT analysis-based secondary accident prevention system for highways using vehicle crash sounds",
 "정민기, 조영신, 함용식, 김중배* ·": "Mingi Jung, Young Shin Cho, Yongsik Ham, Joong Bae Kim* ·",

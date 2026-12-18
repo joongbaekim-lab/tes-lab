@@ -1249,3 +1249,5 @@ html.lang-en .research-jump a { white-space: normal; align-items: flex-start; }
 .popup-foot label { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
 .popup-ok { padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: #15201b; font-size: 13px; font-weight: 700; cursor: pointer; }
 body.popup-open { overflow: hidden; }
+
+.pub-legend { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
