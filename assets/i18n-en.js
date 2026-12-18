@@ -1,5 +1,6 @@
 /* TES Lab. Korean -> English dictionary for the KOR/ENG switch. Keys must match the Korean text exactly. */
 window.TES_EN = {
+"국립공주대, 교육부·한국연구재단 「글로컬랩(컨소시엄형)」 최종 선정 - 9년간(2026.09 ~ 2035.08) 216억 원 규모, 글로벌 친환경 모빌리티 연구거점 구축 (연구책임자 이동경 교수, 국립한밭대·KAIST 컨소시엄, 김중배 교수 참여)": "KNU selected for the Ministry of Education / NRF Glocal Lab (Consortium) program: KRW 21.6 billion over 9 years (Sept. 2026 – Aug. 2035) to build a global eco-friendly mobility research hub (PI Prof. Dongkyoung Lee; consortium with Hanbat National University and KAIST; Prof. Joong Bae Kim participating)",
 "함께 연구하는 기관": "Collaborating Institutions",
 "국내외 대학·연구소·기업과 협력하여 연구를 수행합니다.": "We conduct research in collaboration with universities, research institutes and companies in Korea and abroad.",
 "국방과학연구소 (ADD)": "Agency for Defense Development (ADD)",
