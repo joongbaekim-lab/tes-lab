@@ -610,6 +610,7 @@ window.TES_EN = {
 "중간고사 채점표": "Midterm Exam Scores",
 "기말고사 채점표": "Final Exam Scores",
 "기말고사 채점 결과 (문항별 점수)": "Final Exam Results (Scores by Question)",
+"항목별 점수 확인 (나는 누구인가 · 나의 미래설계 · 조별 조사 · 출석)": "Score Breakdown (Who Am I · My Future Plan · Group Research · Attendance)",
 "숙제 제출 현황": "Homework Submission Status",
 "기말고사 예비 문제 (80문항)": "Final Exam Practice Questions (80 items)",
 "발표 주제: 복사열전달 실험": "Presentation Topic: Radiative Heat Transfer Experiment",
