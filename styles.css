@@ -1229,11 +1229,10 @@ html.lang-en .research-jump a { white-space: normal; align-items: flex-start; }
 .partners-lead { max-width: 420px; margin: 0 0 6px; color: var(--muted); font-size: 15px; line-height: 1.7; text-align: right; }
 .partner-grid { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; list-style: none; }
 .partner-grid li { min-width: 0; }
-.partner-grid a { height: 100%; min-height: 132px; padding: 18px 14px 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: inherit; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.partner-grid a { position: relative; display: block; aspect-ratio: 5 / 3; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: inherit; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .partner-grid a:hover { transform: translateY(-3px); color: inherit; border-color: var(--accent); box-shadow: 0 8px 22px rgba(21, 32, 27, .07); }
-.partner-grid img { width: auto; max-width: 150px; height: 56px; display: block; object-fit: contain; }
-.partner-grid span { color: var(--muted); font-size: 11.5px; font-weight: 600; line-height: 1.35; text-align: center; }
+.partner-grid img { position: absolute; top: 22%; left: 14%; width: 72%; height: 56%; display: block; object-fit: contain; }
 @media (max-width: 1200px) { .partner-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 860px) { .partner-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } .partners .section-heading { flex-direction: column; align-items: flex-start; gap: 10px; } .partners-lead { text-align: left; } }
-@media (max-width: 560px) { .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .partner-grid img { max-width: 120px; height: 48px; } .partner-grid a { min-height: 116px; padding: 14px 10px 12px; } }
+@media (max-width: 860px) { .partner-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; } .partners .section-heading { flex-direction: column; align-items: flex-start; gap: 10px; } .partners-lead { text-align: left; } }
+@media (max-width: 560px) { .partners { padding-bottom: 80px; } .partner-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .partner-grid a { border-radius: 10px; } .partner-grid img { top: 21%; left: 12%; width: 76%; height: 58%; } }
 @media (prefers-reduced-motion: reduce) { .partner-grid a { transition: none; } }
