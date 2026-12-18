@@ -1236,3 +1236,16 @@ html.lang-en .research-jump a { white-space: normal; align-items: flex-start; }
 @media (max-width: 860px) { .partner-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; } .partners .section-heading { flex-direction: column; align-items: flex-start; gap: 10px; } .partners-lead { text-align: left; } }
 @media (max-width: 560px) { .partners { padding-bottom: 80px; } .partner-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .partner-grid a { border-radius: 10px; } .partner-grid img { top: 21%; left: 12%; width: 76%; height: 58%; } }
 @media (prefers-reduced-motion: reduce) { .partner-grid a { transition: none; } }
+
+/* home popup (recruiting poster) */
+.popup { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(10, 14, 12, .72); }
+.popup[hidden] { display: none; }
+.popup-card { position: relative; width: fit-content; max-width: 92vw; display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: #fff; box-shadow: 0 24px 60px rgba(0, 0, 0, .35); }
+.popup-card a { display: block; line-height: 0; }
+.popup-card img { width: auto; max-width: 100%; height: auto; max-height: calc(92vh - 62px); display: block; }
+.popup-close { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .92); color: #15201b; font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0, 0, 0, .22); }
+.popup-close:hover, .popup-ok:hover { color: var(--accent); }
+.popup-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; border-top: 1px solid var(--line); font-size: 13px; }
+.popup-foot label { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
+.popup-ok { padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: #15201b; font-size: 13px; font-weight: 700; cursor: pointer; }
+body.popup-open { overflow: hidden; }

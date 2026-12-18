@@ -1,6 +1,10 @@
 /* TES Lab. Korean -> English dictionary for the KOR/ENG switch. Keys must match the Korean text exactly. */
 window.TES_EN = {
-"AFORE 2026(제15회 Asia-Pacific Forum on Renewable Energy, 제주) 포스터 발표 (오환희, 김대희) 및 'Excellent Poster Presentation Award' 2건 수상 - 'Shape Optimization of Faceted Surfaces for Passive Radiative Cooling of Building Facades' (오환희, 임재현), 'Semantic Segmentation-Based Crack Detection in Electroluminescence Images of Photovoltaic Cells' (김대희)": "Poster presentations at AFORE 2026 (15th Asia-Pacific Forum on Renewable Energy, Jeju) by Hwanhee Oh and Daehee Kim, and two Excellent Poster Presentation Awards: 'Shape Optimization of Faceted Surfaces for Passive Radiative Cooling of Building Facades' (Hwanhee Oh, Jaehyun Lim) and 'Semantic Segmentation-Based Crack Detection in Electroluminescence Images of Photovoltaic Cells' (Daehee Kim)",
+"AFORE 2026(Asia-Pacific Forum on Renewable Energy, 제주) 포스터 발표 및 'Excellent Poster Presentation Award' 수상 (오환희, 김대희)": "Poster presentations at AFORE 2026 (Asia-Pacific Forum on Renewable Energy, Jeju) and Excellent Poster Presentation Awards (Hwanhee Oh, Daehee Kim)",
+"계단식 주파수 가열 위상 잠금 열화상을 이용한 에폭시 몰딩 컴파운드 내부 결함의 신속 검출에 관한 수치해석 연구": "Numerical Study on Rapid Detection of Internal Defects in Epoxy Molding Compound Using Stepped-Frequency Heating Lock-in Thermography",
+"오늘 하루 보지 않기": "Don't show again today",
+"김준서, 임재현, 김대희, 노진성*, 김중배*": "J. Kim, J. Lim, D. Kim, J. Noh*, and J.B. Kim*",
+"ACCEPTED": "ACCEPTED",
 "교육부·한국연구재단 「글로컬랩(컨소시엄형)」 최종 선정 - 2026.09 ~ 2035.08 (9년), 216억 원 규모 · 국립공주대·국립한밭대·KAIST 컨소시엄 (김중배 교수 참여)": "Selected for the Ministry of Education / NRF Glocal Lab (Consortium) program: KRW 21.6 billion over 9 years (Sept. 2026 – Aug. 2035), KNU · Hanbat National University · KAIST consortium (Prof. Joong Bae Kim participating)",
 "함께 연구하는 기관": "Collaborating Institutions",
 "국내외 대학·연구소·기업과 협력하여 연구를 수행합니다.": "We conduct research in collaboration with universities, research institutes and companies in Korea and abroad.",

@@ -37,6 +37,7 @@ if (splash && !root.classList.contains("splash-seen")) {
     root.classList.remove("splash-lock");
     events.forEach(([type, handler]) => window.removeEventListener(type, handler));
     setTimeout(() => { splash.remove(); }, 750);
+    window.dispatchEvent(new Event("tes:entered"));
   };
   let touchY = null;
   const events = [
@@ -240,3 +241,31 @@ document.querySelectorAll(".publication-full").forEach((publication) => {
     nums.forEach((n) => io.observe(n));
   } else nums.forEach(run);
 })();
+
+// Home popup (recruiting poster): shows once the splash is passed; "hide for today" uses localStorage.
+const popup = document.getElementById("popup");
+if (popup) {
+  const HIDE_KEY = "tes-popup-hide-until";
+  let hiddenToday = false;
+  try { hiddenToday = Number(localStorage.getItem(HIDE_KEY) || 0) > Date.now(); } catch (e) { /* storage unavailable */ }
+  const closePopup = () => {
+    if (popup.hidden) return;
+    if (popup.querySelector("#popupHide")?.checked) {
+      try { localStorage.setItem(HIDE_KEY, String(Date.now() + 24 * 60 * 60 * 1000)); } catch (e) { /* storage unavailable */ }
+    }
+    popup.hidden = true;
+    document.body.classList.remove("popup-open");
+  };
+  const openPopup = () => {
+    popup.hidden = false;
+    document.body.classList.add("popup-open");
+    popup.querySelector(".popup-close")?.focus();
+  };
+  popup.querySelectorAll(".popup-close, .popup-ok").forEach((b) => b.addEventListener("click", closePopup));
+  popup.addEventListener("click", (e) => { if (e.target === popup) closePopup(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePopup(); });
+  if (!hiddenToday) {
+    if (document.getElementById("splash")) window.addEventListener("tes:entered", () => setTimeout(openPopup, 500), { once: true });
+    else setTimeout(openPopup, 300);
+  }
+}
