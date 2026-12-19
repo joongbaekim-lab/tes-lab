@@ -826,5 +826,9 @@ window.TES_EN = {
 "한국기계기술학회지": "Journal of the Korean Society of Mechanical Technology",
 "KCI JOURNAL": "KCI JOURNAL",
 "대한기계학회 열공학부문 춘계학술대회, 제주, Apr. 22–25.": "KSME Thermal Engineering Division Spring Conference, Jeju, Apr. 22–25.",
-"대한기계학회 신뢰성부문 춘계학술대회, Mar.": "KSME Reliability Division Spring Conference, Mar."
+"대한기계학회 신뢰성부문 춘계학술대회, Mar.": "KSME Reliability Division Spring Conference, Mar.",
+"민규홍, 함용식, 이상민, 박기봉, 김중배": "Gyuhong Min, Yongsik Ham, Sangmin Lee, Kibong Park, Joong Bae Kim",
+"“수치 해석을 활용한 가스 압력 및 분사 각도에 따른 금속 분말 입도 분포 분석”": "“Analysis of metal powder particle size distribution according to gas pressure and spray angle using numerical simulation”",
+"수치 해석을 활용한 가스 압력 및 분사 각도에 따른 금속 분말 입도 분포 분석": "Analysis of metal powder particle size distribution according to gas pressure and spray angle using numerical simulation",
+"대한기계학회 생산 및 설계공학부문 춘계학술대회, 대전, May 28–30.": "KSME Production and Design Engineering Division Spring Conference, Daejeon, May 28–30."
 };
