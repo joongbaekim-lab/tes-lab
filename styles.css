@@ -206,6 +206,15 @@ main, section, article, footer, nav, .section-wrap, .hero-copy { min-width: 0; }
 .lecture-semester + .lecture-semester { padding-top: 28px; }
 .lecture-semester h3 { margin: 0 0 16px; color: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: .08em; }
 .lecture-course-list { margin: 0; padding: 0; list-style: none; }
+.lecture-fold > summary { display: flex; align-items: center; gap: 12px; cursor: pointer; list-style: none; }
+.lecture-fold > summary::-webkit-details-marker { display: none; }
+.lecture-fold > summary h3 { margin: 0; }
+.lecture-fold > summary h3::before { content: "▸"; display: inline-block; margin-right: 8px; transition: transform .2s; }
+.lecture-fold[open] > summary h3::before { transform: rotate(90deg); }
+.lecture-fold[open] > summary h3 { margin-bottom: 16px; }
+.fold-hint { color: var(--muted); font-size: 11px; }
+.lecture-fold[open] .fold-hint { display: none; }
+.lecture-fold > summary:hover h3 { color: var(--ink); }
 .lecture-course { padding: 15px 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: center; border-top: 1px solid var(--line); }
 .lecture-course h4 { margin: 0; font-size: 14px; font-weight: 600; }
 .lecture-course p { margin: 5px 0 0; color: var(--muted); font-size: 11px; }
